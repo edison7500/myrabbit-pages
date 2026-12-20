@@ -34,7 +34,7 @@
           <nav>
             <a class="wide" href="#screenshots" data-zh="应用截图">Screenshots</a>
             <a class="wide" href="#install" data-zh="安装指南">Install guide</a>
-            <a class="release" href="https://github.com/edison7500/myrabbit/releases/tag/v0.1.1" data-zh="更新日志">Release notes</a>
+            <a class="release" href="https://github.com/edison7500/myrabbit/releases/tag/v0.1.2" data-zh="更新日志">Release notes</a>
             <a href="https://github.com/edison7500/myrabbit">GitHub
               <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 7h10v10M7 17 17 7"/></svg>
             </a>
@@ -52,9 +52,9 @@
             </h1>
             <p data-zh="用开源客户端 MyRabbit 查看流量来源、热门页面和实时访客。手机直连 Rybbit Cloud 或自托管实例，MyRabbit 不中转分析数据。">Track referrals, top pages and live visits with MyRabbit. The app is open source and sends analytics requests straight to Rybbit Cloud or your own server.</p>
             <div class="actions">
-              <a class="download" href="https://github.com/edison7500/myrabbit/releases/download/v0.1.1/MyRabbit-0.1.1-2-release.apk">
+              <a class="download" href="https://github.com/edison7500/myrabbit/releases/download/v0.1.2/MyRabbit-0.1.2-3-release-arm64-v8a.apk">
                 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 15V3M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4m4-5 5 5 5-5"/></svg>
-                <span data-zh="下载 Android APK">Download for Android</span>
+                <span data-zh="下载 ARM64 版">Download ARM64 APK</span>
               </a>
               <button id="scan" aria-haspopup="dialog" hidden>
                 <svg aria-hidden="true" viewBox="0 0 24 24">
@@ -65,9 +65,13 @@
               </button>
             </div>
             <div class="metadata">
-              <a href="https://github.com/edison7500/myrabbit/releases/tag/v0.1.1">v0.1.1</a>
-              <span>Android 7.0+</span><a href="#size">APK · 121 MB</a>
-              <a href="https://github.com/edison7500/myrabbit/releases/download/v0.1.1/MyRabbit-0.1.1-2-release.apk.sha256">SHA-256</a>
+              <a href="https://github.com/edison7500/myrabbit/releases/tag/v0.1.2">v0.1.2</a>
+              <span>Android 7.0+</span><a href="#size">ARM64 · 24 MB</a>
+              <a href="https://github.com/edison7500/myrabbit/releases/download/v0.1.2/MyRabbit-0.1.2-3-release-arm64-v8a.apk.sha256" aria-label="ARM64 SHA-256">SHA-256</a>
+            </div>
+            <div class="metadata universal">
+              <a href="https://github.com/edison7500/myrabbit/releases/download/v0.1.2/MyRabbit-0.1.2-3-release.apk" data-zh="不确定机型？下载通用版 · 50 MB">Not sure? Get the universal APK · 50 MB</a>
+              <a href="https://github.com/edison7500/myrabbit/releases/download/v0.1.2/MyRabbit-0.1.2-3-release.apk.sha256" aria-label="Universal APK SHA-256">SHA-256</a>
             </div>
             <a class="guide" href="#install"><span data-zh="如何安装和验证 APK">How to install and verify the APK</span>
               <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
@@ -150,20 +154,24 @@
           </details>
           <details id="verify">
             <summary><span data-zh="如何验证文件和签名？">How do I verify the file and signature?</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></summary>
-            <p data-zh="在电脑上计算 APK 文件的 SHA-256，并与下方值核对。若校验值不一致，请勿安装。">Calculate the APK’s SHA-256 on your computer and compare it with the value below. If it differs, do not install the file.</p>
+            <p data-zh="在电脑上计算 APK 文件的 SHA-256，并与对应版本的校验值核对。若校验值不一致，请勿安装。">Calculate the APK’s SHA-256 on your computer and compare it with the value for your download. If it differs, do not install the file.</p>
             <p data-zh="在 macOS 上，将 APK 与 .sha256 文件放在同一目录，在该目录下运行以下命令。">On macOS, save the APK and its .sha256 file in the same folder and run this command there.</p>
-            <code>shasum -a 256 -c MyRabbit-0.1.1-2-release.apk.sha256</code>
-            <h3>APK SHA-256</h3>
-            <code>3463c68f0452392356db691c8b759d924499bb6404908c134493060885a8f921</code>
-            <p data-zh="要检查发布者签名，请用 Android SDK 构建工具运行以下命令，核对签名证书指纹。">Use Android SDK Build Tools to verify the signature and compare the signing certificate fingerprint.</p>
-            <code>apksigner verify --print-certs MyRabbit-0.1.1-2-release.apk</code>
+            <h3>ARM64 APK · SHA-256</h3>
+            <code>shasum -a 256 -c MyRabbit-0.1.2-3-release-arm64-v8a.apk.sha256</code>
+            <code id="arm64-hash">87876737c61385fff9a14bf682b0325231b565365c1d4634d3858c1ea164a994</code>
+            <h3 data-zh="通用版 APK · SHA-256">Universal APK · SHA-256</h3>
+            <code>shasum -a 256 -c MyRabbit-0.1.2-3-release.apk.sha256</code>
+            <code id="universal-hash">6d8de9544ae7c92ec9ec91875aebcc38ed19313f554fef3db91554a17799eb3c</code>
+            <p data-zh="两个版本使用同一签名证书。在只存放所下载版本的目录中，用 Android SDK 构建工具核对签名证书指纹。">Both APKs use the same signing certificate. In a folder containing only your chosen APK, run this Android SDK Build Tools command and compare the certificate fingerprint.</p>
+            <code>apksigner verify --print-certs MyRabbit-0.1.2-3-release*.apk</code>
             <h3 data-zh="签名证书 SHA-256">Signing certificate SHA-256</h3>
             <code>82e57d1ffb7b36872ef5e60c9aed49436997a79d6dda8dfd9677dd99ade07ea6</code>
             <a href="https://developer.android.com/tools/apksigner" data-zh="查看 apksigner 文档">apksigner documentation</a>
           </details>
           <details id="size">
-            <summary><span data-zh="为什么 APK 有 121 MB？">Why is the APK 121 MB?</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></summary>
-            <p data-zh="v0.1.1 是通用安装包，包含 React Native 运行环境和四种处理器架构的原生库（arm64-v8a、armeabi-v7a、x86、x86_64）。所有支持的设备共用同一个 APK，无需选择机型。">The universal v0.1.1 APK includes the React Native runtime and native libraries for four CPU architectures (arm64-v8a, armeabi-v7a, x86 and x86_64). The same download works across supported devices.</p>
+            <summary><span data-zh="如何选择 ARM64 版和通用版？">Which APK should I choose?</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></summary>
+            <p data-zh="大多数新款 Android 手机可用 ARM64 版（约 24 MB）。如果不确定设备架构，选择通用版（约 50 MB），支持 arm64-v8a、armeabi-v7a、x86 和 x86_64。">Most recent Android phones support the ARM64 APK (about 24 MB). If you’re unsure, choose the universal APK (about 50 MB). It supports arm64-v8a, armeabi-v7a, x86 and x86_64.</p>
+            <p data-zh="从 GitHub 旧版升级时，直接安装即可保留本地配置。请勿先卸载旧版。">To keep your settings, install over the previous GitHub release without uninstalling it first.</p>
           </details>
           <details>
             <summary><span data-zh="如何连接我的 Rybbit 站点？">How do I connect my site?</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></summary>
@@ -173,7 +181,7 @@
           <details>
             <summary><span data-zh="哪些数据会发送给其他服务？">What data goes to other services?</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></summary>
             <p data-zh="加载网站图标时，MyRabbit 会将站点或来源网站的主机名发送给 DuckDuckGo 的图标服务。生成可选的 AI 报告时，最近七个完整自然日的汇总分析数据会发送给你选择的 AI 服务商。">To fetch website icons, MyRabbit sends site or referrer hostnames to DuckDuckGo’s favicon service. If you generate an AI report, your chosen AI provider receives aggregate analytics for the last seven complete days.</p>
-            <a href="https://github.com/edison7500/myrabbit/blob/v0.1.1/docs/PRIVACY.md" data-zh="了解数据使用详情">Read the privacy notes</a>
+            <a href="https://github.com/edison7500/myrabbit/blob/v0.1.2/docs/PRIVACY.md" data-zh="了解数据使用详情">Read the privacy notes</a>
           </details>
         </div>
       </section>
@@ -182,10 +190,10 @@
     <footer>
       <span data-zh="MyRabbit 是独立开发的非官方 Rybbit 客户端。">MyRabbit is an independent, unofficial Rybbit client.</span>
       <div>
-        <a href="https://github.com/edison7500/myrabbit/releases/tag/v0.1.1" data-zh="更新日志">Release notes</a>
+        <a href="https://github.com/edison7500/myrabbit/releases/tag/v0.1.2" data-zh="更新日志">Release notes</a>
         <a href="https://github.com/edison7500/myrabbit/issues" data-zh="问题反馈">Issues</a>
-        <a href="https://github.com/edison7500/myrabbit/blob/v0.1.1/docs/PRIVACY.md" data-zh="隐私说明">Privacy</a>
-        <a href="https://github.com/edison7500/myrabbit/blob/v0.1.1/LICENSE" data-zh="MIT 许可">MIT License</a>
+        <a href="https://github.com/edison7500/myrabbit/blob/v0.1.2/docs/PRIVACY.md" data-zh="隐私说明">Privacy</a>
+        <a href="https://github.com/edison7500/myrabbit/blob/v0.1.2/LICENSE" data-zh="MIT 许可">MIT License</a>
       </div>
     </footer>
 
@@ -209,7 +217,7 @@
       </form>
       <h2 id="scan-title" data-zh="用手机扫码下载">Scan with your phone</h2>
       <img src="release-qr.svg" alt="" width="246" height="246">
-      <a class="release" href="https://github.com/edison7500/myrabbit/releases/tag/v0.1.1" data-zh="在 GitHub 发布页选择 APK 文件。">Choose the APK under Assets on GitHub.</a>
+      <a class="release" href="https://github.com/edison7500/myrabbit/releases/tag/v0.1.2" data-zh="在 GitHub 发布页选择 APK 文件。">Choose the APK under Assets on GitHub.</a>
     </dialog>
   </body>
 </html>

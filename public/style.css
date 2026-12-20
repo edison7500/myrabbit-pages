@@ -119,6 +119,8 @@ h1 em {
   font-size: 14px;
   color: #5b526f;
 }
+.metadata.universal { margin-top: 10px; }
+.universal a:first-child { color: #4f329a; font-weight: 600; }
 .metadata > * + *::before {
   content: "";
   display: inline-block;
@@ -224,7 +226,7 @@ dialog button { z-index: 1; position: absolute; top: 4px; right: 4px; width: 44p
   h1 { font-size: clamp(37px, 11.3vw, 68px); }
   .intro p { margin: 22px auto 26px; max-width: 26em; font-size: 16px; text-wrap: balance; }
   .actions, .metadata { justify-content: center; }
-  .download { height: 55px; font-size: 17px; }
+  .download { height: 55px; font-size: clamp(15px, 4.4vw, 17px); padding: 0 21px; }
   .metadata { font-size: clamp(11px, 3.3vw, 14px); }
   .metadata > * + *::before { margin-inline: 6px; }
   .phone { width: min(67vw, 280px); }
