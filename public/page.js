@@ -23,8 +23,9 @@ let index = 0;
 function showScreenshot(position) {
   index = (position + screenshots.length) % screenshots.length;
   const [file, en, zh] = screenshots[index];
+  screenImage.height = file === 'connection' ? 1566 : 1560;
   screenImage.src = file + '.webp';
-  screenImage.alt = chinese ? zh : en;
+  screenImage.alt = (file === 'connection' ? 'iOS' : 'Android') + ' · ' + (chinese ? zh : en);
   document.querySelector('#current').textContent =
     screenImage.alt + ' · ' + (index + 1) + ' / ' + screenshots.length;
   Array.from(dots.children).forEach((dot, i) => dot.classList.toggle('active', i === index));
@@ -79,7 +80,9 @@ for (const [image] of thumbnails) {
   link.onclick = event => {
     if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
     event.preventDefault();
-    zoom.querySelector('img').src = image.src;
+    const preview = zoom.querySelector('img');
+    preview.height = Number(image.getAttribute('height'));
+    preview.src = image.src;
     zoom.querySelector('strong').textContent = image.alt;
     zoom.showModal();
   };

@@ -34,7 +34,7 @@
           <nav>
             <a class="wide" href="#screenshots" data-zh="应用截图">Screenshots</a>
             <a class="wide" href="#install" data-zh="安装指南">Install guide</a>
-            <a class="release" href="https://github.com/edison7500/myrabbit/releases/tag/v0.1.0" data-zh="更新日志">Release notes</a>
+            <a class="release" href="https://github.com/edison7500/myrabbit/releases/tag/v0.1.1" data-zh="更新日志">Release notes</a>
             <a href="https://github.com/edison7500/myrabbit">GitHub
               <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 7h10v10M7 17 17 7"/></svg>
             </a>
@@ -52,7 +52,7 @@
             </h1>
             <p data-zh="用开源客户端 MyRabbit 查看流量来源、热门页面和实时访客。手机直连 Rybbit Cloud 或自托管实例，MyRabbit 不中转分析数据。">Track referrals, top pages and live visits with MyRabbit. The app is open source and sends analytics requests straight to Rybbit Cloud or your own server.</p>
             <div class="actions">
-              <a class="download" href="https://github.com/edison7500/myrabbit/releases/download/v0.1.0/MyRabbit-0.1.0-1-release.apk">
+              <a class="download" href="https://github.com/edison7500/myrabbit/releases/download/v0.1.1/MyRabbit-0.1.1-2-release.apk">
                 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 15V3M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4m4-5 5 5 5-5"/></svg>
                 <span data-zh="下载 Android APK">Download for Android</span>
               </a>
@@ -65,9 +65,9 @@
               </button>
             </div>
             <div class="metadata">
-              <a href="https://github.com/edison7500/myrabbit/releases/tag/v0.1.0">v0.1.0</a>
-              <span>Android 7.0+</span><a href="#size">APK · 112 MB</a>
-              <a href="https://github.com/edison7500/myrabbit/releases/download/v0.1.0/MyRabbit-0.1.0-1-release.apk.sha256">SHA-256</a>
+              <a href="https://github.com/edison7500/myrabbit/releases/tag/v0.1.1">v0.1.1</a>
+              <span>Android 7.0+</span><a href="#size">APK · 121 MB</a>
+              <a href="https://github.com/edison7500/myrabbit/releases/download/v0.1.1/MyRabbit-0.1.1-2-release.apk.sha256">SHA-256</a>
             </div>
             <a class="guide" href="#install"><span data-zh="如何安装和验证 APK">How to install and verify the APK</span>
               <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
@@ -76,7 +76,7 @@
 
           <figure class="showcase">
             <div class="phone">
-              <img id="screen" draggable="false" src="explore.webp" alt="Explore" width="720" height="1566" fetchpriority="high">
+              <img id="screen" draggable="false" src="explore.webp" alt="Explore" width="720" height="1560" fetchpriority="high">
             </div>
             <figcaption>
               <div class="controls" hidden>
@@ -90,8 +90,8 @@
                   <span class="sr-only" data-zh="下一张">Next screenshot</span>
                 </button>
               </div>
-              <div id="current" aria-live="polite" aria-atomic="true">Explore</div>
-              <div class="availability" data-zh="iOS 开发版截图，暂未上架">iOS preview · Still in development</div>
+              <div id="current" aria-live="polite" aria-atomic="true">Android · Explore</div>
+              <div class="availability" data-zh="Android 版已发布 · iOS 开发中">Available on Android · iOS in development</div>
             </figcaption>
           </figure>
         </div>
@@ -99,35 +99,35 @@
 
       <section id="screenshots" class="gallery">
         <h2 data-zh="从流量概览到访客动态">From traffic trends to live visits</h2>
-        <p data-zh="截图来自 iOS 开发版，部分界面和功能与 Android v0.1.0 有所不同。">These screenshots are from the iOS build in development. Layouts and features may differ on Android v0.1.0.</p>
+        <p data-zh="前三张为 Android v0.1.1 的示例数据截图，连接设置来自 iOS 开发版。">The first three screenshots show Android v0.1.1 with sample data. The connection form is from the iOS preview.</p>
         <div class="grid">
           <article>
             <a class="thumbnail" href="dashboard.webp">
-              <img src="dashboard.webp" loading="lazy" width="720" height="1566" alt="Dashboard" data-zh-alt="数据概览">
+              <img src="dashboard.webp" loading="lazy" width="720" height="1560" alt="Dashboard" data-zh-alt="数据概览">
             </a>
             <h3 data-zh="数据概览">Dashboard</h3>
             <p data-zh="对比访客数、会话数、浏览量、每次会话浏览页数、跳出率和会话时长。">Compare visitors, sessions, pageviews, pages per session, bounce rate and session duration.</p>
           </article>
           <article>
             <a class="thumbnail" href="realtime.webp">
-              <img src="realtime.webp" loading="lazy" width="720" height="1566" alt="Realtime" data-zh-alt="实时访客">
+              <img src="realtime.webp" loading="lazy" width="720" height="1560" alt="Realtime" data-zh-alt="实时访客">
             </a>
             <h3 data-zh="实时访客">Realtime</h3>
-            <p data-zh="查看过去 30 分钟内的会话，最多显示 100 条。停留在此页时，列表每 30 秒刷新一次。">See up to 100 sessions from the last 30 minutes. The list refreshes every 30 seconds while open.</p>
+            <p data-zh="查看当前在线人数，轻点最近的会话，了解访客依次浏览了哪些页面、触发了哪些事件。">See how many people are active now. Open a visitor profile to follow pageviews and events in order.</p>
           </article>
           <article>
             <a class="thumbnail" href="metric-trends.webp">
-              <img src="metric-trends.webp" loading="lazy" width="720" height="1566" alt="Trends" data-zh-alt="指标趋势">
+              <img src="metric-trends.webp" loading="lazy" width="720" height="1560" alt="Trends" data-zh-alt="指标趋势">
             </a>
             <h3 data-zh="指标趋势">Trends</h3>
-            <p data-zh="选择日期范围，轻点概览中的任一指标，查看它随时间的变化。">Pick a date range and tap a dashboard metric to see how it changed over time.</p>
+            <p data-zh="对比六项指标的变化趋势。概览和流量分析共用已保存的日期范围及临时筛选条件。">Compare trends across all six metrics. Dashboard and Explore share your saved date range and temporary traffic filters.</p>
           </article>
           <article>
             <a class="thumbnail" href="connection.webp">
               <img src="connection.webp" loading="lazy" width="720" height="1566" alt="Connections" data-zh-alt="连接设置">
             </a>
             <h3 data-zh="连接设置">Connections</h3>
-            <p data-zh="使用 API 密钥，在同一服务器的多个站点之间切换。Android v0.1.0 一次可保存一个连接。">Use an API key to switch between sites on one server. Android v0.1.0 saves one connection at a time.</p>
+            <p data-zh="在多个 Rybbit Cloud 和自托管实例之间切换。每个连接单独保存 API 密钥，并记住上次选择的站点。">Switch between multiple Cloud and self-hosted servers. Each connection keeps its own API key and remembers your last site.</p>
           </article>
         </div>
       </section>
@@ -151,22 +151,29 @@
           <details id="verify">
             <summary><span data-zh="如何验证文件和签名？">How do I verify the file and signature?</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></summary>
             <p data-zh="在电脑上计算 APK 文件的 SHA-256，并与下方值核对。若校验值不一致，请勿安装。">Calculate the APK’s SHA-256 on your computer and compare it with the value below. If it differs, do not install the file.</p>
+            <p data-zh="在 macOS 上，将 APK 与 .sha256 文件放在同一目录，在该目录下运行以下命令。">On macOS, save the APK and its .sha256 file in the same folder and run this command there.</p>
+            <code>shasum -a 256 -c MyRabbit-0.1.1-2-release.apk.sha256</code>
             <h3>APK SHA-256</h3>
-            <code>42c2e5bbc353264d4842c92e65174a0a0457e28bff02dd12f9cf91387ccfa123</code>
+            <code>3463c68f0452392356db691c8b759d924499bb6404908c134493060885a8f921</code>
             <p data-zh="要检查发布者签名，请用 Android SDK 构建工具运行以下命令，核对签名证书指纹。">Use Android SDK Build Tools to verify the signature and compare the signing certificate fingerprint.</p>
-            <code>apksigner verify --print-certs MyRabbit-0.1.0-1-release.apk</code>
+            <code>apksigner verify --print-certs MyRabbit-0.1.1-2-release.apk</code>
             <h3 data-zh="签名证书 SHA-256">Signing certificate SHA-256</h3>
             <code>82e57d1ffb7b36872ef5e60c9aed49436997a79d6dda8dfd9677dd99ade07ea6</code>
             <a href="https://developer.android.com/tools/apksigner" data-zh="查看 apksigner 文档">apksigner documentation</a>
           </details>
           <details id="size">
-            <summary><span data-zh="为什么 APK 有 112 MB？">Why is the APK 112 MB?</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></summary>
-            <p data-zh="v0.1.0 是通用安装包，包含 React Native 运行环境和四种处理器架构的原生库（arm64-v8a、armeabi-v7a、x86、x86_64）。所有支持的设备共用同一个 APK，无需选择机型。">The universal v0.1.0 APK includes the React Native runtime and native libraries for four CPU architectures (arm64-v8a, armeabi-v7a, x86 and x86_64). The same download works across supported devices.</p>
+            <summary><span data-zh="为什么 APK 有 121 MB？">Why is the APK 121 MB?</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></summary>
+            <p data-zh="v0.1.1 是通用安装包，包含 React Native 运行环境和四种处理器架构的原生库（arm64-v8a、armeabi-v7a、x86、x86_64）。所有支持的设备共用同一个 APK，无需选择机型。">The universal v0.1.1 APK includes the React Native runtime and native libraries for four CPU architectures (arm64-v8a, armeabi-v7a, x86 and x86_64). The same download works across supported devices.</p>
           </details>
           <details>
             <summary><span data-zh="如何连接我的 Rybbit 站点？">How do I connect my site?</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></summary>
-            <p data-zh="在 Rybbit 中创建可读取站点列表及分析数据的 API 密钥。在 Android v0.1.0 中轻点「Add a site」，选择 Cloud 或填写自托管服务器的 HTTPS 地址，粘贴密钥并测试连接。测试通过后保存并选择站点。">Create a Rybbit API key with site discovery and analytics read access. In Android v0.1.0, tap Add a site, select Cloud or enter your self-hosted HTTPS URL, then paste the key. Test the connection before saving and choosing a site.</p>
+            <p data-zh="在 Rybbit 中创建可读取站点列表及分析数据的 API 密钥。在 MyRabbit 中轻点「添加连接」，选择 Cloud 或填写自托管服务器的 HTTPS 地址，粘贴密钥并测试连接。测试通过后保存并选择站点。">Create a Rybbit API key with site discovery and analytics read access. In MyRabbit, tap Add connection, select Cloud or enter your self-hosted HTTPS URL, then paste the key. Test the connection before saving and choosing a site.</p>
             <p data-zh="密钥通过 SecureStore 保存在设备上。分析请求直接发往你配置的服务器。反馈问题时请勿附上密钥或访客数据。">Your device stores the key in SecureStore. Analytics requests go directly to the server you configure. Keep keys and visitor data out of bug reports.</p>
+          </details>
+          <details>
+            <summary><span data-zh="哪些数据会发送给其他服务？">What data goes to other services?</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></summary>
+            <p data-zh="加载网站图标时，MyRabbit 会将站点或来源网站的主机名发送给 DuckDuckGo 的图标服务。生成可选的 AI 报告时，最近七个完整自然日的汇总分析数据会发送给你选择的 AI 服务商。">To fetch website icons, MyRabbit sends site or referrer hostnames to DuckDuckGo’s favicon service. If you generate an AI report, your chosen AI provider receives aggregate analytics for the last seven complete days.</p>
+            <a href="https://github.com/edison7500/myrabbit/blob/v0.1.1/docs/PRIVACY.md" data-zh="了解数据使用详情">Read the privacy notes</a>
           </details>
         </div>
       </section>
@@ -175,10 +182,10 @@
     <footer>
       <span data-zh="MyRabbit 是独立开发的非官方 Rybbit 客户端。">MyRabbit is an independent, unofficial Rybbit client.</span>
       <div>
-        <a href="https://github.com/edison7500/myrabbit/releases/tag/v0.1.0" data-zh="更新日志">Release notes</a>
+        <a href="https://github.com/edison7500/myrabbit/releases/tag/v0.1.1" data-zh="更新日志">Release notes</a>
         <a href="https://github.com/edison7500/myrabbit/issues" data-zh="问题反馈">Issues</a>
-        <a href="https://github.com/edison7500/myrabbit/blob/v0.1.0/docs/PRIVACY.md" data-zh="隐私说明">Privacy</a>
-        <a href="https://github.com/edison7500/myrabbit/blob/v0.1.0/LICENSE" data-zh="MIT 许可">MIT License</a>
+        <a href="https://github.com/edison7500/myrabbit/blob/v0.1.1/docs/PRIVACY.md" data-zh="隐私说明">Privacy</a>
+        <a href="https://github.com/edison7500/myrabbit/blob/v0.1.1/LICENSE" data-zh="MIT 许可">MIT License</a>
       </div>
     </footer>
 
@@ -202,7 +209,7 @@
       </form>
       <h2 id="scan-title" data-zh="用手机扫码下载">Scan with your phone</h2>
       <img src="release-qr.svg" alt="" width="246" height="246">
-      <a class="release" href="https://github.com/edison7500/myrabbit/releases/tag/v0.1.0" data-zh="在 GitHub 发布页选择 APK 文件。">Choose the APK under Assets on GitHub.</a>
+      <a class="release" href="https://github.com/edison7500/myrabbit/releases/tag/v0.1.1" data-zh="在 GitHub 发布页选择 APK 文件。">Choose the APK under Assets on GitHub.</a>
     </dialog>
   </body>
 </html>

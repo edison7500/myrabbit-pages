@@ -16,7 +16,7 @@ Test English and Chinese, mobile and desktop widths, the screenshot carousel, en
 
 - Check the latest **published** Android release on GitHub. Update versioned links, Android requirements, APK size, file name, features and both translations in `public/index.html`.
 - Compare the APK SHA-256 with the published digest. Check the signing certificate separately with `apksigner verify --print-certs <apk>`. Update the two labeled values and regenerate `public/release-qr.svg` with the release URL.
-- Keep the platform labels accurate. The screenshots show iOS development builds, including a connection form with no credentials. Update the carousel entries in `public/page.js` and gallery in `public/index.html` when replacing screenshots.
+- Keep the platform labels accurate. The six Android demo screens use sample data from the app’s Fastlane listing. The empty connection form comes from the iOS development build. Update the carousel entries in `public/page.js` and gallery in `public/index.html` when replacing screenshots.
 - To refresh the share image, open `share.html` locally in a 1200 × 630 CSS pixel desktop viewport at 1× scale and save a JPEG screenshot as `public/share.jpg`. Update canonical, Open Graph and X card URLs together if the public domain changes.
 
 ## Production
